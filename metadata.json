@@ -1,0 +1,7 @@
+{
+  "name": "PetAllergyScan",
+  "description": "Scan pet food labels to detect ingredients your pet is allergic to. Manage multiple pet profiles and keep them safe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
